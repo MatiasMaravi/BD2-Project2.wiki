@@ -1,4 +1,3 @@
-# BD2-Project2 🔍
 ## 📝 Descripción del Proyecto
 El siguiente proyecto trata sobre entender y aplicar los algoritmos de
 búsqueda y recuperación de la información basado en el contenido. 
