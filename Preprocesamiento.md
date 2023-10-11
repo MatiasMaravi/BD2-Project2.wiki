@@ -1,23 +1,24 @@
+# Introducción
 
 El preprocesamiento de textos es una fase crucial para garantizar la calidad y eficacia de las aplicaciones de procesamiento de texto, ya que permite convertir datos textuales crudos en información estructurada y procesable.
-## Pasos
 
+# Pasos
 
-### 1. Tokenización
+## 1. Tokenización
 - En este paso se divide el texto en unidades más pequeñas llamadas “tokens”. Es esencial para facilitar el análisis y procesamiento de texto o tareas posteriores al preprocesamiento.
 
 
-### 2.Eliminar signos innecesarios
+## 2.Eliminar signos innecesarios
 
 
 -  En este paso se eliminan los signos de puntuación y caracteres especiales encontrados en el texto.
 
 
-### 3. Filtrar StopWords
+## 3. Filtrar StopWords
 - En este paso se debe utilizar un stoplist, el cual nos ayudará a filtrar los Stopwords, los cuales son palabras consideradas muy comunes, y esto dependerá del idioma en que este escrito es texto.
 
 
-### 4. Stemming
+## 4. Stemming
 
 
 - En este paso se reemplaza cada palabra por su raíz, de tal manera que la información de cada palabra no se pierda por completo pero se eliminen sus prefijos o sufijos. De esta manera se simplifican las palabras derivadas.
@@ -25,7 +26,7 @@ El preprocesamiento de textos es una fase crucial para garantizar la calidad y e
 
 
 
-## Implementación
+# Implementación
 
 - Importamos las librerias para realizar el preprocesamiento
 
