@@ -1,7 +1,5 @@
-# Preprocesamiento
 
-
-- El preprocesamiento de textos es una fase crucial para garantizar la calidad y eficacia de las aplicaciones de procesamiento de texto, ya que permite convertir datos textuales crudos en información estructurada y procesable.
+El preprocesamiento de textos es una fase crucial para garantizar la calidad y eficacia de las aplicaciones de procesamiento de texto, ya que permite convertir datos textuales crudos en información estructurada y procesable.
 ## Pasos
 
 
