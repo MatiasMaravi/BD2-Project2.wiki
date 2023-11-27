@@ -33,21 +33,21 @@ python3 app.py
 
 ### Formulario para realizar consulta
 
-![](https://github.com/MatiasMaravi/BD2-Project2/tree/main/assets/images/formulario.png)
+![](https://github.com/MatiasMaravi/BD2-Project2/blob/main/assets/images/formulario.png)
 
 ### Muestra resultados de consulta textual
 
-![](https://github.com/MatiasMaravi/BD2-Project2/tree/main/assets/images/result1.png)
+![](https://github.com/MatiasMaravi/BD2-Project2/blob/main/assets/images/result1.png)
 
 ### Podemos ver la letra de la cancion
 
 
-![](https://github.com/MatiasMaravi/BD2-Project2/tree/main/assets/images/result2.png)
+![](https://github.com/MatiasMaravi/BD2-Project2/blob/main/assets/images/result2.png)
 
 ### Consultamos los mas parecidos en multimedia
 
 
-![](https://github.com/MatiasMaravi/BD2-Project2/tree/main/assets/images/result3.png)
+![](https://github.com/MatiasMaravi/BD2-Project2/blob/main/assets/images/result3.png)
 
 
 ## Recursos
