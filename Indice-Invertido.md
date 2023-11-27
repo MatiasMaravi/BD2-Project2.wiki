@@ -95,7 +95,7 @@ class BSBI:
 
 - En el metodo `merge_index()` se aplicaremos como estrategia la agrupacion de los bloques por capas, asegurando así que todos los bloques puedan compararse entre sí y que al final se obtenga un índice invertido global ordenado y dividido en bloques. La capa 0 es la capa inicial, donde cada capa tiene un tamaño de 2^i, siendo i el número de la capa. Por ejemplo, la capa 0 tiene un tamaño de 2^0=1, lo que significa que se agrupará de 1 en 1. La capa 1 tiene un tamaño de 2^1=2, lo que implica agrupar de 2 en 2. La capa 2 tiene un tamaño de 2^2=4, agrupándose de 4 en 4, y así sucesivamente. Es importante destacar que el número total de bloques debe ser una potencia de 2 para que la estrategia pueda aplicarse.
 
-![Alt text](image.png)
+![Alt text](https://github.com/MatiasMaravi/BD2-Project2/blob/leo/image.png)
 
 - En esta primera parte se calcula el numero de capaz con las cuales se trabajara, si el numero de capas es 1 entonces se carga el indice invertido global y se guarda en un archivo, si el numero de capas es mayor a 1 entonces se procede a calcular el numero de bloques que se van a agrupar en cada capa, hallando la potencia de 2 mas cercana al numero de bloques pero que sea mayor o igual.
     
