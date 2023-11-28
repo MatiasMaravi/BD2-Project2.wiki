@@ -535,3 +535,14 @@ def building():
 
         return result[:k] 
 ```
+## Experimentacion
+
+|               | PostgreSQL     | MongoDB    | SPIMI      |
+| ------------- | -------------- | ---------- | ---------- |
+| N = 1000      | 14.778 ms      | 0.116 ms   | 513.140 ms |
+| N = 2000      | 15.129 ms      | 0.197 ms   | 477.520 ms |
+| N = 4000      | 15.072 ms      | 0.161 ms   | 474.942 ms |
+| N = 8000      | 14.142 ms      | 0.204 ms   | 486.690 ms |
+| N = 15000     | 27.289 ms      | 0.256 ms   | 462.502 ms |
+
+![imagen](https://github.com/MatiasMaravi/BD2-Project2/blob/main/assets/images/comp1.png)
