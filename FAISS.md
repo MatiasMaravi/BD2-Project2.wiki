@@ -38,6 +38,16 @@ Si bien existen otros índices que soportan los requerimientos mencionados antes
 
 Cabe resaltar que, en este caso, los resultados de la similitud de audios estamos comprobando que tan parecido es la progresión musical en comparación a la query. Por lo tanto, no tenemos en cuenta lo que sería el género de las canciones.
 
+# Experimentacion
+|               | KNN-Secuencial | KNN-RTree  | FAISS      | 
+| ------------- | -------------- | ---------- | ---------- |
+| N = 1000      | 28.852 ms      | 0.050 ms   | 0.114 ms   | 
+| N = 2000      | 59.175 ms      | 0.065 ms   | 0.158 ms   | 
+| N = 4000      | 115.341 ms     | 0.072 ms   | 0.123 ms   | 
+| N = 8000      | 230.965 ms     | 0.103 ms   | 0.198 ms   | 
+| N = 15000     | 444.175 ms     | 0.225 ms   | 0.206 ms   | 
+
+![imagen](https://github.com/MatiasMaravi/BD2-Project2/blob/main/assets/images/comp2.png)
 # Fuentes
 - Meta. (s.f.) *GitHub - facebookresearch/faiss: A library for efficient similarity search and clustering of dense vectors*. Github. Recuperado el 25 de noviembre de 2023 de https://github.com/facebookresearch/faiss
 
